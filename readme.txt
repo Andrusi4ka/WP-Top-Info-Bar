@@ -4,7 +4,7 @@ Tags: notification bar, top bar, announcement, banner, promo
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 4.0.0
+Stable tag: 4.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -27,6 +27,8 @@ WP Top Bar adds a "WP Top Bar" menu where you create one or more bars shown abov
 * Animations are switched off for visitors who ask for reduced motion.
 
 Bundles [Plugin Update Checker](https://github.com/YahnisElsts/plugin-update-checker) 5 (MIT).
+
+Reports to Relevant: once a day, and when one of Relevant's plugins is installed, updated, switched on or off or deleted, the site tells Relevant AS its address, its WordPress and PHP versions, the plugin's version and the newer one WordPress offers, how many users of each role have access, and the role (never the name) of the user behind the change; also what the plugin says of itself: its description, author, requirements, latest changes and the pictures of its README. This is how Relevant knows where a fix is needed. Relevant can ask the site to report or to update the plugin. Nothing runs on the site's own pages.
 
 == Installation ==
 
@@ -51,6 +53,11 @@ Its bars and settings. Images chosen for the bar stay in the media library.
 From this plugin's GitHub releases. The plugin header's "Update URI" stops WordPress from offering a wordpress.org plugin of the same folder name.
 
 == Changelog ==
+
+= 4.1.0 =
+* Reports to Relevant: the site tells Relevant AS which version of WP Top Bar it has and when it is installed, updated, switched on or off or deleted, so Relevant knows where an update is needed, and can update it from afar. No texts or images are sent; what is sent is listed in the plugin's description. The bars work as before.
+* Updates: the site reads one small file of the latest release instead of asking GitHub's API, which allows few requests from one server. No more "Could not determine if updates are available" (HTTP status code: 403) where many sites or plugins share a server. This update itself may still meet it once: try again an hour later.
+* Deleting the plugin also removes its stored update check.
 
 = 4.0.0 =
 * Several bars: each is edited with the WordPress publish box, has a priority and a shortcode, and can be switched on or off and cloned from the list.

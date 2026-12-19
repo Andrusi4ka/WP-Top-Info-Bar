@@ -35,3 +35,10 @@ if (is_multisite()) {
 } else {
 	wp_top_info_bar_delete_data();
 }
+
+// Last update check (Plugin Update Checker).
+delete_site_option('external_updates-wp-top-info-bar');
+
+// Tells the centre that the plugin is gone (beacon/README.md).
+require_once __DIR__ . '/beacon/load.php';
+Relevant_Beacon_Loader::uninstall('wp-top-info-bar');
